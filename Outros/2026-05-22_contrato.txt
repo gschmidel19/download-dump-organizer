@@ -1,0 +1,3 @@
+Contrato de prestação de serviços.
+Valor mensal: R$ 2.000.
+Prazo: 12 meses.
